@@ -1,0 +1,278 @@
+:root {
+    --primary-color: #521EFB;
+    --heading-color: #14094A;
+    --secondary-color: rgb(160, 128, 253);
+    --background-color: #F8F8F8;
+    --text-color: #55515F;
+}
+
+
+body{ 
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+}
+h3{
+    font-size: 2.5rem;
+    line-height: 1.5;
+    color:  var(--heading-color);
+}
+/* General paragraph styling */
+p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--text-color);
+}
+
+/* Hero sections */
+.hero-section {
+    padding: 80px 0;
+}
+
+/* Hero headings */
+.hero-section h1 {
+    font-weight: 700;
+    color: var(--heading-color);
+}
+
+/* Hero paragraphs */
+.hero-section p {
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+/* Hero images */
+.hero-section img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Hero buttons */
+.hero-section .btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.hero-section .btn-primary:hover {
+    background-color: #3d13c9;
+    border-color: #3d13c9;
+}
+#title{
+  text-align: center;
+}
+.navbar {
+    background-color: var(--background-color);
+}
+.navbar-brand{
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: var(--primary-color);
+    font-family: 'Playfair Display';
+    
+    
+} 
+.navbar-nav{
+    font-family: 'Playfair Display';
+    color: #059797;
+}
+.navbar-nav .nav-link { 
+    color: var(--heading-color);
+}
+.navbar-nav .nav-link:hover {
+    color: var(--primary-color);
+}
+/* this section is for the hero section called the title-header */
+.title-header{
+   
+    background: linear-gradient(
+        110deg,
+        #A080FD,
+        #D9C9FF,
+        #F8F8F8
+    );
+    color: var(--heading-color);
+    padding: 100px 0;
+    text-align: center;
+}
+/* features section */
+body {
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+}
+
+h3 {
+    font-size: 2.5rem;
+    line-height: 1.5;
+    color: var(--heading-color);
+}
+
+p {
+    font-size: 1.5rem;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--text-color);
+}
+
+#title {
+    text-align: center;
+}
+
+.navbar {
+    background-color: var(--background-color);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: var(--primary-color);
+    font-family: 'Playfair Display';
+}
+
+.navbar-nav {
+    font-family: 'Playfair Display';
+}
+
+.navbar-nav .nav-link {
+    color: var(--heading-color);
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--primary-color);
+}
+
+/* Hero section */
+.title-header {
+    background: linear-gradient(
+        110deg,
+        #A080FD,
+        #D9C9FF,
+        #F8F8F8
+    );
+    color: var(--heading-color);
+    padding: 100px 0;
+    text-align: center;
+}
+
+/* General Hero Styling */
+.hero-section {
+    padding: 80px 0;
+}
+
+/* Hero Headings */
+.hero-section h1 {
+    font-weight: 700;
+    color: #14094A;
+}
+
+/* Hero Paragraphs */
+.hero-section p {
+    color: #55515F;
+    line-height: 1.7;
+}
+
+/* Hero Images */
+.hero-section img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Hero Buttons */
+.hero-section .btn-primary {
+    background-color: #521EFB;
+    border-color: #521EFB;
+}
+
+.hero-section .btn-primary:hover {
+    background-color: #3d13c9;
+    border-color: #3d13c9;
+}
+.title-header h1 {
+    color: var(--heading-color);
+    font-size: 3.5rem;
+}
+
+.title-header p {
+    color: var(--text-color);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.title-image {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Features section */
+#features {
+    text-align: center;
+    padding: 7% 15%;
+    background-color: #fff;
+    position: relative;
+}
+
+.feature-box {
+    text-align: center;
+    padding: 5%;
+}
+
+.icon {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.icon:hover {
+    color: var(--secondary-color);
+}
+/* testimonials */
+/* testimonial-section */
+#testimonials{
+    background-color: var(--primary-color);
+    text-align: center;
+    color: white;
+} 
+.carousel-item{
+    padding:7% 15%;
+}
+.testimonial-image{
+    width: 10%;
+    border-radius: 100%;
+    margin: 20px;
+}
+/* cta */
+#cta{
+    background-color: var(--secondary-color); ;
+    text-align: center;
+    color: white;
+    padding: 4% 15%;
+}
+.cta-heading{
+    font-family: "montserrat";
+    font-size: 3.5rem;
+    line-height: 1.5;
+    color: white;
+}
+#footer{
+  
+    text-align: center;
+    color: rgb(7, 7, 7);
+    padding: 7% 15%;
+    
+}
+.social-icon{
+    margin: 20px 10px;
+    }
+
+@media(max-width:1028px){
+
+    #title{
+       text-align: center;
+    }
+    .title-image{
+        padding-top: 10%;
+        position:static;
+        transform: rotate(0);
+        right: 10%;
+    }
+}
